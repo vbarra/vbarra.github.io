@@ -65,7 +65,6 @@ about:
 ---
 
 
-**3-** Y. Bouaziz, V. Barra, Logic Tensor Networks and Positive-Unlabeled Learning for Single-Positive Multi-Label Visual Recognition, **Neural Computing and Applications**, 2026
 
 **2- ** G Levillain, P Beaurepaire, V Barra, Neural Network-based Moments for Probability Density Function Identification, **Probabilistic Engineering Mechanics**, 2025
 
@@ -76,9 +75,11 @@ about:
 ## Journal articles
 ---
 
-**58- ** A Ferchichi, A Ben Abbes, V Barra, I.R Farah.  <a href="https://www.sciencedirect.com/science/article/pii/S0925231226029358?dgcid=coauthor" target="_blank">SYNAPSE: A Multi-Agent LLM Framework with Parameter-Free Cross-Attention Fusion for Interpretable Multimodal Spatio-Temporal Forecasting</a>, **NeuroComputing**,  2027. (to appear) 
+**59-** Y. Bouaziz, V. Barra, Logic Tensor Networks and Positive-Unlabeled Learning for Single-Positive Multi-Label Visual Recognition, **Neural Computing and Applications**, 2027 (to appear)
 
-**57- ** A Ferchichi, A Ben Abbes, V Barra, I.R Farah.  A Transformer-Based Explainable Deep Learning Model for Counterfactual Causal Intervention in Multivariate Spatio-Temporal Time Series Forecasting, **Neural Computing and Applications**,  2027. (to appear) 
+**58- ** A Ferchichi, A Ben Abbes, V Barra, I.R Farah.  <a href="https://www.sciencedirect.com/science/article/pii/S0925231226029358?dgcid=coauthor" target="_blank">SYNAPSE: A Multi-Agent LLM Framework with Parameter-Free Cross-Attention Fusion for Interpretable Multimodal Spatio-Temporal Forecasting</a>, **NeuroComputing**,  2027. 
+
+**57- ** A Ferchichi, A Ben Abbes, V Barra, I.R Farah.  <a href="https://link.springer.com/article/10.1007/s00521-026-12732-6" target="_blank">A Transformer-Based Explainable Deep Learning Model for Counterfactual Causal Intervention in Multivariate Spatio-Temporal Time Series Forecasting</a>, **Neural Computing and Applications**,  2027. 
 
 **56- ** I W Sanou, J Baderot, A Hallal, V Barra, J Foucher, MAFE-SVD: Multi-scale Contrast Enhancement and Edge-aware Segmentation using Singular Value Decomposition for Low-contrast Electron Microscopy Images, **IEEE Transactions on Semiconductor Manufacturing**, 2026 (to Appear)
 
@@ -232,6 +233,7 @@ about:
 
 ## Conference proceedings
 ---
+
 
 **77-** F. Piantoni, N. Robin, V. Barra, Understanding inequalities in migration. Rethinking actor dynamics through discourse, images, and narratives: an example from ECOWAS,  8ème Édition des REAF 2024, Université Côte d’Azur, Nice,Jul 2024, Nice, France
 
