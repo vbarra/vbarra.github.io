@@ -234,6 +234,7 @@ about:
 ## Conference proceedings
 ---
 
+**78-** N. Ghariani, A. Ben Abbes, P.S.G. de Mattos Neto, V. Barra, ECHO: Reliability-Aware Online Routing of Exogenous Information for Adaptive Time-Series Forecasting, Proceedings of ICAART 2027.
 
 **77-** F. Piantoni, N. Robin, V. Barra, Understanding inequalities in migration. Rethinking actor dynamics through discourse, images, and narratives: an example from ECOWAS,  8ème Édition des REAF 2024, Université Côte d’Azur, Nice,Jul 2024, Nice, France
 
